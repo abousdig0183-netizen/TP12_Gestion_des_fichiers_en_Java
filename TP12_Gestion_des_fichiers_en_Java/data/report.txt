@@ -1,0 +1,4 @@
+=== Rapport des employes ===
+Nom: Alice, Age: 25, Poste: Engineer
+Nom: Bob, Age: 30, Poste: Manager
+Fin du rapport.
